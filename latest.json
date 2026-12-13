@@ -1,9 +1,9 @@
 {
-  "versionCode": 1110,
-  "versionName": "11.1",
-  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1110.apk",
-  "sha256": "68ad944fdbccd0cf0d58a9c6f5cdd124f24ed125b94ebe96720c8283ada743c6",
-  "note": "入场动画 + 公告弹窗(带更新提示)",
+  "versionCode": 1120,
+  "versionName": "11.2",
+  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1120.apk",
+  "sha256": "c37fdb035d9f7901298a2bdacaed52903065d2ff277bf67e5ba891a591db5d73",
+  "note": "授权真测 + 更新多镜像 + 本地包兜底",
   "force": true,
-  "minVersion": 1110
+  "minVersion": 1120
 }

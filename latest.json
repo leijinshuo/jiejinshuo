@@ -1,9 +1,9 @@
 {
-  "versionCode": 1090,
-  "versionName": "10.9",
-  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1090.apk",
-  "sha256": "c57fec1303fd7db8e0af6c148dd79b542b2cfd1b14ed79deacb5ae77f53df82a",
-  "note": "凌空悬浮·可拖动回弹 + 多镜像下载",
+  "versionCode": 1100,
+  "versionName": "11.0",
+  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1100.apk",
+  "sha256": "16ff1724277ebbaad1cfa5c823b2ab59dc6d1bc56d97ddfc8ad4f8d91df8500c",
+  "note": "下载进度条+多镜像+失败兜底",
   "force": true,
-  "minVersion": 1090
+  "minVersion": 1100
 }

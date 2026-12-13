@@ -1,9 +1,9 @@
 {
-  "versionCode": 1070,
-  "versionName": "10.7",
-  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1070.apk",
-  "sha256": "493e2b75f708c720b9f9c0a26545fc50d15534aff91b3d9440811331429bb6d1",
-  "note": "自动更新已打通(含缓存与镜像回退)",
+  "versionCode": 1080,
+  "versionName": "10.8",
+  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1080.apk",
+  "sha256": "b5f2147effafcc2d2444b1b640d3ce251c055799f010b823d2269cd2561487d4",
+  "note": "深色液态玻璃 + 下载多镜像(修卡住)",
   "force": true,
-  "minVersion": 1070
+  "minVersion": 1080
 }

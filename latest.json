@@ -1,9 +1,9 @@
 {
-  "versionCode": 1080,
-  "versionName": "10.8",
-  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1080.apk",
-  "sha256": "b5f2147effafcc2d2444b1b640d3ce251c055799f010b823d2269cd2561487d4",
-  "note": "深色液态玻璃 + 下载多镜像(修卡住)",
+  "versionCode": 1090,
+  "versionName": "10.9",
+  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1090.apk",
+  "sha256": "c57fec1303fd7db8e0af6c148dd79b542b2cfd1b14ed79deacb5ae77f53df82a",
+  "note": "凌空悬浮·可拖动回弹 + 多镜像下载",
   "force": true,
-  "minVersion": 1080
+  "minVersion": 1090
 }

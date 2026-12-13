@@ -1,11 +1,11 @@
 {
-  "versionCode": 1140,
-  "versionName": "11.4",
-  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1140.apk",
-  "sha256": "94cb0fb3e4cdd10dee489971c22c43fc40cc0f417de26c0a92c30ed0c0c6370f",
-  "note": "更新进度可见+镜像状态+版本号显示修正",
+  "versionCode": 1150,
+  "versionName": "11.5",
+  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1150.apk",
+  "sha256": "9ee33e40bae38b5ed95167551f104ee053844ec6b111c7c745a4b6084f7afb4a",
+  "note": "能检测到 LSPosed 了",
   "urlCn": "",
   "page": "",
-  "force": true,
-  "minVersion": 1140
+  "force": false,
+  "minVersion": 0
 }

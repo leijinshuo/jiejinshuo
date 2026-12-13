@@ -1,1 +1,9 @@
-{"versionCode":1040,"versionName":"10.4","url":"https://ntfy.sh/file/H5OTs022CqyK.apk","note":"远程通道打通","force":true,"minVersion":1040}
+{
+  "versionCode": 1060,
+  "versionName": "10.6",
+  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1060.apk",
+  "sha256": "ff73600c30b282a2d5913ecda873a80bc470d4d123c4b79067007d81882cecbe",
+  "note": "远程更新打通：装 10.5 会被要求更新到 10.6",
+  "force": true,
+  "minVersion": 1060
+}

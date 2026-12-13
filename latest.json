@@ -1,9 +1,9 @@
 {
-  "versionCode": 1060,
-  "versionName": "10.6",
-  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1060.apk",
-  "sha256": "ff73600c30b282a2d5913ecda873a80bc470d4d123c4b79067007d81882cecbe",
-  "note": "远程更新打通：装 10.5 会被要求更新到 10.6",
-  "force": true,
-  "minVersion": 1060
+  "versionCode": 1050,
+  "versionName": "10.5",
+  "url": "https://raw.githubusercontent.com/leijinshuo/jiejinshuo/main/apk/tzls-1050.apk",
+  "sha256": "23537d7401a67a4379ca44de513745016a751ed3f2868d854d97f78752042f9b",
+  "note": "远程更新接入 GitHub 仓库",
+  "force": false,
+  "minVersion": 0
 }
